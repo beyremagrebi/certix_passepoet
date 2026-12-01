@@ -7,6 +7,7 @@ import Register from "./pages/auth/Register";
 import ForgotPassword from "./pages/auth/ForgotPassword";
 import App from "./App";
 import { SettingsPage } from "./pages/dashboard/settings/SettingsPage";
+import ExperiencePage from "./pages/dashboard/experiences/ExperiencePage";
 
 
 function Certix() {
@@ -36,7 +37,7 @@ function Certix() {
                     />
                     <Route
                         path="experiences"
-                        element={<Page title="Experiences" />}
+                        element={<ExperiencePage></ExperiencePage>}
                     />
                     <Route
                         path="activities"
